@@ -1,0 +1,3 @@
+*# Ignore Excel temporary/lock files
+~$*pune_doctors_full_data.xlsx
+
